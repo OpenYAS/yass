@@ -63,20 +63,18 @@ Notes:
 - Cross-build success does not identify the correct userspace ABI. Inspect
   the actual firmware; model names alone do not select GOARCH/GOARM.
 
-## Module path before publishing
+## Using the published module
 
-The module path is currently the placeholder `yass`. Before publishing
-under a repository URL, rename it consistently:
-
-```bash
-go mod edit -module github.com/<owner>/yass
-# update every import path:
-grep -rl '"yass/' --include='*.go' . | xargs sed -i 's|"yass/|"github.com/<owner>/yass/|g'
-grep -rl '"yass"' --include='*.go' . | xargs sed -i 's|"yass"|"github.com/<owner>/yass"|g'
-go build ./... && go test ./...
-```
+`go get github.com/OpenYAS/yass@v0.3.0-alpha.1` resolves the tagged SDK.
+Use the canonical imports shown in the examples.
 
 ## Copying the project out
+
+The repository is self-contained: no `replace` directives, no local
+paths in `go.mod`, no generated files. Retain both copyright notices in
+LICENSE when copying: migrated code carries original OpenQuasar attribution.
+Attribution is not a runtime dependency. A plain copy builds and tests
+without access to the original repository:
 
 ```bash
 cp -r yass/ /somewhere/fresh

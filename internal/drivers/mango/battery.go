@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"yass/internal/drivers/internal/common"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const (

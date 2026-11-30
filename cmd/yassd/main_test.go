@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/runtime"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass/internal/runtime"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 func TestReadAppsStrictBoundedValidation(t *testing.T) {

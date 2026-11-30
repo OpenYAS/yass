@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"yass"
+	"github.com/OpenYAS/yass"
 )
 
 // findScenario returns the scenario with the given ID.

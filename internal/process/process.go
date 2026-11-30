@@ -14,7 +14,7 @@ import (
 	"syscall"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Process exposes no mutable exec.Cmd fields to concurrent callers.

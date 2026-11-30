@@ -1,6 +1,6 @@
 // Example: audio, mute and display control through YASS.
 //
-// Demonstrates standalone use of YASS: opens the device
+// Demonstrates standalone use of YASS without OpenQuasar: opens the device
 // HAL (mock by default), inspects audio/display capabilities, reads/adjusts
 // volume, checks hardware mute and renders text on any available display.
 //
@@ -19,8 +19,8 @@ import (
 	"log"
 	"time"
 
-	"yass"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func main() {

@@ -3,7 +3,7 @@ package midi
 import (
 	"log"
 
-	"yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
 )
 
 // clockDisplay drives Station Midi's monochrome segmented front display via

@@ -1,17 +1,19 @@
 # Changelog
 
 All notable changes to the **YASS (Yandex Station SDK)** project are documented in this file.
-YASS maintains an independent release version.
+YASS maintains an independent release version (separate from OpenQuasar's `1.0.0-rc.1`).
 
 ## [0.3.0-alpha.1] — 2026-11-30
 
 ### Added
+- Canonical Go module path `github.com/OpenYAS/yass`.
+- Apache-2.0 licensing for the SDK distribution, with the original MIT text and attribution retained.
 - Dedicated `VERSION`, `CHANGELOG.md`, and `docs/VERSIONING.md` defining SemVer and public API (`pkg/hal`, `pkg/capability`, `pkg/ipc`) compatibility rules.
 - `pkg/version` package (`version.SDK`, `version.CapabilityAPI`, `version.IPCProtocol`, `version.Info`) and `yass.BuildVersionInfo()`.
 - IPC endpoint `GET /v1/version` returning `ipc.GatewayInfo` (`sdk_version`, `capability_api_version`, `ipc_protocol_version`, `model`, `platform`).
 - `ipc.Client` helpers: `Version(ctx)`, `Ping(ctx)`, and `HasFeature(ctx, feature)`.
 - Standalone `examples/ipc-monitor` example demonstrating in-process mock `yassd` IPC gateway + client inspection.
-- `tools/package -yass` now reads `third_party/yass/VERSION` directly and includes `VERSION`, `CHANGELOG.md`, and `docs/VERSIONING.md`.
+- The standalone Git tag and the `VERSION` file identify the SDK release.
 
 ## [0.2.0] — 2026-11-28
 

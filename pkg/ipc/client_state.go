@@ -6,7 +6,7 @@ import (
 	"io"
 	"net/http"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Version queries SDK, capability contract, and IPC protocol versions from GET /v1/version.

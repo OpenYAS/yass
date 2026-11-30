@@ -9,9 +9,9 @@ import (
 	"strconv"
 	"time"
 
-	"yass/pkg/audio"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func (g *Gateway) audioState(w http.ResponseWriter, r *http.Request) {

@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 type blockedLED struct {

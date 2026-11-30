@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"yass/internal/drivers/internal/common"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestStation_DisplayUnsupportedWhenSysfsAbsent(t *testing.T) {

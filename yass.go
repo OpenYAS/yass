@@ -23,17 +23,17 @@ import (
 	"log"
 	"sync"
 
-	"yass/internal/eventbridge"
+	"github.com/OpenYAS/yass/internal/eventbridge"
 
-	"yass/internal/drivers"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/hal"
-	"yass/pkg/input"
-	"yass/pkg/ipc"
-	"yass/pkg/plugin"
-	"yass/pkg/version"
+	"github.com/OpenYAS/yass/internal/drivers"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/input"
+	"github.com/OpenYAS/yass/pkg/ipc"
+	"github.com/OpenYAS/yass/pkg/plugin"
+	"github.com/OpenYAS/yass/pkg/version"
 )
 
 // Version is the SDK version.
@@ -176,7 +176,7 @@ func (i *Instance) Plugins(logger *log.Logger) *plugin.Manager {
 }
 
 // Gateway builds an IPC gateway bound to this instance, for embedding a
-// local HTTP/UNIX API into custom daemons.
+// local HTTP/UNIX API into custom daemons without OpenQuasar.
 func (i *Instance) Gateway(socketPath, masterToken string) (*ipc.Gateway, error) {
 	g, err := ipc.NewGateway(i.hal, i.caps, ipc.Options{
 		SocketPath:  socketPath,

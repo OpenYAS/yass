@@ -6,10 +6,10 @@ import (
 	"os"
 	"sync"
 
-	"yass/internal/drivers/internal/fbscreen"
-	"yass/internal/platform"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/internal/drivers/internal/fbscreen"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // Community-verified on live bergamot firmware 0.369.1.50 (reverse-mini-3.md):

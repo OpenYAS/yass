@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Linux evdev codes used by the station buttons and switches.

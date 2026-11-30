@@ -10,11 +10,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"yass/internal/drivers/internal/fbscreen"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/fbscreen"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestStation2CapabilitiesAndAudio(t *testing.T) {

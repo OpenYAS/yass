@@ -8,12 +8,12 @@ import (
 	"regexp"
 	"sync"
 
-	"yass/internal/process"
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
-	"yass/pkg/led"
-	"yass/pkg/system"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
+	"github.com/OpenYAS/yass/pkg/system"
 )
 
 // Caps returns the normalized capability descriptor of a known model

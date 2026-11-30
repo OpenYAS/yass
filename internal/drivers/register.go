@@ -8,18 +8,18 @@
 package drivers
 
 import (
-	"yass/internal/drivers/bergamot"
-	"yass/internal/drivers/generic"
-	"yass/internal/drivers/lite"
-	"yass/internal/drivers/mango"
-	"yass/internal/drivers/max"
-	"yass/internal/drivers/midi"
-	"yass/internal/drivers/mini"
-	"yass/internal/drivers/orion"
-	"yass/internal/drivers/pickle"
-	"yass/internal/drivers/plum"
-	"yass/internal/drivers/station2"
-	"yass/internal/platform"
+	"github.com/OpenYAS/yass/internal/drivers/bergamot"
+	"github.com/OpenYAS/yass/internal/drivers/generic"
+	"github.com/OpenYAS/yass/internal/drivers/lite"
+	"github.com/OpenYAS/yass/internal/drivers/mango"
+	"github.com/OpenYAS/yass/internal/drivers/max"
+	"github.com/OpenYAS/yass/internal/drivers/midi"
+	"github.com/OpenYAS/yass/internal/drivers/mini"
+	"github.com/OpenYAS/yass/internal/drivers/orion"
+	"github.com/OpenYAS/yass/internal/drivers/pickle"
+	"github.com/OpenYAS/yass/internal/drivers/plum"
+	"github.com/OpenYAS/yass/internal/drivers/station2"
+	"github.com/OpenYAS/yass/internal/platform"
 )
 
 // RegisterAll registers every bundled model driver into the registry.

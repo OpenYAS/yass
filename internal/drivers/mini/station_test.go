@@ -7,8 +7,8 @@ import (
 	"log"
 	"testing"
 
-	"yass/internal/platform"
-	"yass/pkg/capability"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
 )
 
 func testOptions() platform.Options {

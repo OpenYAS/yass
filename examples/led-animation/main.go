@@ -17,8 +17,8 @@ import (
 	"log"
 	"time"
 
-	"yass"
-	"yass/pkg/capability"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/capability"
 )
 
 func main() {

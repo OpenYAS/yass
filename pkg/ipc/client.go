@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Client talks to a yassd (or any YASS gateway) over its UNIX socket.

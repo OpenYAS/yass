@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestScreen_DiscoveryAndUnavailable(t *testing.T) {

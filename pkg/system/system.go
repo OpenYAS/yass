@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // ReadStats collects a SystemStats snapshot. It never returns an error:

@@ -4,7 +4,7 @@ import (
 	"runtime"
 	"testing"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestReadStats(t *testing.T) {

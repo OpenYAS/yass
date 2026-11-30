@@ -1,6 +1,8 @@
 # YASS Versioning & Compatibility Policy
 
-YASS (`module yass`) uses Semantic Versioning (`MAJOR.MINOR.PATCH[-prerelease]`) stored in [`VERSION`](../VERSION) and exported by [`yass.Version`](../yass.go) (`version.SDK`).
+YASS (`module github.com/OpenYAS/yass`) uses Semantic Versioning (`MAJOR.MINOR.PATCH[-prerelease]`) stored in [`VERSION`](../VERSION) and exported by [`yass.Version`](../yass.go) (`version.SDK`).
+
+> Build and tag releases from this repository. Use `git archive --format=zip --output=YASS-v0.3.0-alpha.1-source.zip v0.3.0-alpha.1` for the versioned source archive.
 
 ## Version Streams
 
@@ -20,3 +22,5 @@ YASS (`module yass`) uses Semantic Versioning (`MAJOR.MINOR.PATCH[-prerelease]`)
    - Clients can query `GET /v1/version` (read-only) to inspect `sdk_version`, `capability_api_version`, and `ipc_protocol_version` before relying on optional endpoints.
 3. **Internal packages (`internal/*`)**:
    - All hardware drivers (`internal/drivers/*`) and platform probes remain internal and are **not** part of the public compatibility contract.
+
+The standalone SDK and the pinned OpenQuasar copy are distributed under [Apache-2.0](../LICENSE). See [NOTICE](../NOTICE) and [previous MIT terms](../LICENSE-MIT).

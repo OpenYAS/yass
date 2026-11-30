@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 type testPlugin struct {

@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/process"
-	"yass/pkg/audio"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // specRecordingFactory captures process.Spec and completes immediately.

@@ -8,7 +8,7 @@ import (
 	"errors"
 	"sync"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // ErrOverflow is delivered to a subscriber that could not keep up: the

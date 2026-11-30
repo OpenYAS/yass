@@ -63,20 +63,18 @@ GOOS=linux GOARCH=amd64 go build -o bin/yassd-linux-amd64 ./cmd/yassd
 - Кросс-сборка не определяет ABI userspace. Проверяйте фактическую
   прошивку: одного имени модели недостаточно для GOARCH/GOARM.
 
-## Путь модуля перед публикацией
+## Подключение опубликованного модуля
 
-Сейчас путь модуля — заглушка `yass`. Перед публикацией под URL
-репозитория переименуйте его согласованной заменой:
-
-```bash
-go mod edit -module github.com/<owner>/yass
-# обновить все пути импорта:
-grep -rl '"yass/' --include='*.go' . | xargs sed -i 's|"yass/|"github.com/<owner>/yass/|g'
-grep -rl '"yass"' --include='*.go' . | xargs sed -i 's|"yass"|"github.com/<owner>/yass"|g'
-go build ./... && go test ./...
-```
+`go get github.com/OpenYAS/yass@v0.3.0-alpha.1` устанавливает SDK указанной версии.
+Используйте канонические импорты из примеров.
 
 ## Копирование проекта
+
+Репозиторий самодостаточен: нет `replace`-директив, нет локальных путей
+в `go.mod`, нет генерируемых файлов. Сохраните обе copyright-строки LICENSE:
+перенесённый код сохраняет исходную атрибуцию OpenQuasar. Атрибуция — не
+runtime-зависимость. Копия каталога собирается и тестируется без доступа
+к исходному репозиторию:
 
 ```bash
 cp -r yass/ /somewhere/fresh

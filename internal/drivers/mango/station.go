@@ -4,13 +4,13 @@ package mango
 import (
 	"context"
 
-	"yass/internal/drivers/internal/alsa"
-	"yass/internal/drivers/internal/common"
-	"yass/internal/platform"
-	"yass/pkg/audio"
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/alsa"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const ampMute = "speaker Acm8625 AMP mute status"

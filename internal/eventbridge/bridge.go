@@ -7,8 +7,8 @@ import (
 	"log"
 	"sync"
 
-	"yass/pkg/events"
-	"yass/pkg/input"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/input"
 )
 
 // Bridge owns one synchronously registered hub subscription.

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"yass"
+	"github.com/OpenYAS/yass"
 )
 
 type HILReport struct {

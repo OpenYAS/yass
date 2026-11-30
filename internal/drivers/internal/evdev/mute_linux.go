@@ -6,7 +6,7 @@ import (
 	"syscall"
 	"unsafe"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const (

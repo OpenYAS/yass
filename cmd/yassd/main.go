@@ -35,8 +35,8 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"yass"
-	"yass/internal/runtime"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/internal/runtime"
 )
 
 func main() {

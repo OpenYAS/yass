@@ -7,10 +7,10 @@ import (
 	"log"
 	"testing"
 
-	"yass/internal/drivers/internal/fbscreen"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/fbscreen"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestLedRing_SysfsDriver(t *testing.T) {

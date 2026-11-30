@@ -6,10 +6,10 @@ import (
 	"log"
 	"sync"
 
-	"yass/pkg/capability"
-	"yass/pkg/hal"
-	"yass/pkg/led"
-	"yass/pkg/system"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
+	"github.com/OpenYAS/yass/pkg/system"
 )
 
 // NewHAL wraps a model driver into the public hal.StationHAL: it layers

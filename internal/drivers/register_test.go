@@ -7,8 +7,8 @@ import (
 	"log"
 	"testing"
 
-	"yass/internal/platform"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func buildStation(t *testing.T, id string) platform.Station {

@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const (

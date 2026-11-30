@@ -21,9 +21,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"yass/internal/process"
-	"yass/pkg/audio"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Config parameterizes the shared ALSA audio driver across models.

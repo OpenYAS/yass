@@ -7,15 +7,15 @@ import (
 	"log"
 	"sync"
 
-	"yass/internal/eventbridge"
+	"github.com/OpenYAS/yass/internal/eventbridge"
 
-	"yass/internal/drivers"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/input"
-	"yass/pkg/ipc"
-	"yass/pkg/plugin"
+	"github.com/OpenYAS/yass/internal/drivers"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/input"
+	"github.com/OpenYAS/yass/pkg/ipc"
+	"github.com/OpenYAS/yass/pkg/plugin"
 )
 
 // Options configures a Daemon.

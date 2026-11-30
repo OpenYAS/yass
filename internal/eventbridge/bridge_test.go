@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/events"
-	"yass/pkg/hal"
-	"yass/pkg/input"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/input"
 )
 
 func TestUnexpectedInputEndIsReported(t *testing.T) {

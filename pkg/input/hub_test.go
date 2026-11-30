@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // fakeSource is a controllable hal.InputController.

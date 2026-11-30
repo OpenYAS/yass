@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/platform"
-	"yass/pkg/events"
-	"yass/pkg/hal"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 type countedInput struct {

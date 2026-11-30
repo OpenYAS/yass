@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func queryFBInfo(string) (Info, error) { return Info{}, hal.ErrUnsupported }

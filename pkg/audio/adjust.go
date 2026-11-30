@@ -1,7 +1,7 @@
 package audio
 
 import (
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // AdjustVolume reads the current volume, applies delta, clamps to

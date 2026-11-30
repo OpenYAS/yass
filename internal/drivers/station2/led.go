@@ -6,10 +6,10 @@ import (
 	"os"
 	"sync"
 
-	"yass/internal/drivers/internal/fbscreen"
-	"yass/internal/platform"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/internal/drivers/internal/fbscreen"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // gowin_led_device.ko (rev2res_panel): /dev/fb0 ("YNDX LED screen"), 89x1 pixels,

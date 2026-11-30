@@ -15,8 +15,8 @@ import (
 	"sync"
 	"time"
 
-	"yass/pkg/events"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 // Manifest describes one external application. Applications are separate

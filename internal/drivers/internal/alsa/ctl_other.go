@@ -6,7 +6,7 @@ import (
 	"context"
 	"io"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func openKernelMixer(string) (KernelMixer, error) {

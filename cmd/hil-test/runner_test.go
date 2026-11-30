@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"yass"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestPCMAnalysis_ExtremeValuesAndOverflow(t *testing.T) {

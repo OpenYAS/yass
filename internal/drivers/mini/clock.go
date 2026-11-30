@@ -3,7 +3,7 @@ package mini
 import (
 	"log"
 
-	"yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
 )
 
 // clockDisplay drives Station Mini 2's 32-LED monochrome 7-segment display via

@@ -3,7 +3,7 @@ package device
 import (
 	"testing"
 
-	"yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/capability"
 )
 
 func TestIdentify(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/device"
 )
 
 // probeStation makes Init a test failure: detection must only construct a

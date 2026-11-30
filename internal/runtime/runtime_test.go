@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/ipc"
-	"yass/pkg/plugin"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/ipc"
+	"github.com/OpenYAS/yass/pkg/plugin"
 )
 
 var socketSeq int

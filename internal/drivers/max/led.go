@@ -7,9 +7,9 @@ import (
 	"os"
 	"sync"
 
-	"yass/internal/platform"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // Community-verified facts (Yandex Station Extended, msg 134950/135631,

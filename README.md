@@ -19,6 +19,12 @@ additional server or cloud account.
 > owner. Hardware interoperability was researched on devices owned by
 > the contributors.
 
+## Projects using YASS
+
+**OpenQuasar** is an independent voice and device-control platform that uses YASS for hardware access.
+
+Add the SDK with `go get github.com/OpenYAS/yass@v0.3.0-alpha.1`.
+
 ## Features
 
 - **Single hardware API** (`pkg/hal`): LED (colors, named states,
@@ -201,6 +207,6 @@ Russian translation: [README.ru.md](README.ru.md) и [docs/ru/](docs/ru).
 
 YASS is licensed under the [Apache License 2.0](LICENSE) (SPDX: Apache-2.0).
 [NOTICE](NOTICE) and the [third-party notices](THIRD_PARTY_NOTICES.md) preserve
-the original attribution. See the
+the original attribution and previously granted MIT rights. See the
 [contribution guidelines](CONTRIBUTING.md). YASS is self-contained and
 independent of Yandex.

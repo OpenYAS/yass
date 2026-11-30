@@ -10,8 +10,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"yass/internal/platform"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func newTestOptions() platform.Options {

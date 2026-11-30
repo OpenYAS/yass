@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // MockStationHAL is an in-memory StationHAL for development, tests and

@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/process"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func discardLogger() *log.Logger { return log.New(io.Discard, "", 0) }

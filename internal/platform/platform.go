@@ -17,10 +17,10 @@ import (
 	"strings"
 	"sync"
 
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // Station is one model-specific hardware profile.

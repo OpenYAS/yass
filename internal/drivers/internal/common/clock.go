@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const defaultLEDClassRoot = "/sys/class/leds"

@@ -3,9 +3,9 @@ package mango
 import (
 	"testing"
 
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestStreetPlaybackAndCaptureBoundary(t *testing.T) {

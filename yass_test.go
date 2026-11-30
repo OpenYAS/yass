@@ -8,13 +8,13 @@ import (
 
 	"testing"
 	"time"
-	"yass/pkg/hal"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/ipc"
 
-	"yass"
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/version"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/version"
 )
 
 func TestVersionConsistency(t *testing.T) {

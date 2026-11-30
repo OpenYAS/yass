@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unicode"
 
-	"yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/capability"
 )
 
 // Model identifiers used across YASS (HAL IDs, IPC responses, CLI flags).

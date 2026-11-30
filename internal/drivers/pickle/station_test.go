@@ -6,10 +6,10 @@ import (
 	"log"
 	"testing"
 
-	"yass/internal/drivers/internal/alsa"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/alsa"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestStation_ProfileAndHonestCapabilities(t *testing.T) {

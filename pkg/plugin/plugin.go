@@ -14,8 +14,8 @@ import (
 	"context"
 	"log"
 
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // EventHandler receives an event type and its payload.

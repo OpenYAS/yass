@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func writeMockFile(t *testing.T, path, content string) {

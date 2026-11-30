@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // MultiInput fans one or more evdev Listeners into a single hal.InputController

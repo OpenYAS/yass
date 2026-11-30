@@ -11,9 +11,9 @@ import (
 	"sync"
 	"testing"
 
-	"yass/internal/process"
-	"yass/pkg/audio"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 type fakeKernelMixer struct {

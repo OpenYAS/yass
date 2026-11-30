@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func shortSocket(t *testing.T) string {

@@ -20,10 +20,10 @@ import (
 	"path/filepath"
 	"time"
 
-	"yass"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 func main() {

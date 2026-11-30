@@ -15,7 +15,7 @@ import (
 	"time"
 	"unsafe"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Linux _IOC encoding helpers (universal across arm/arm64/x86).

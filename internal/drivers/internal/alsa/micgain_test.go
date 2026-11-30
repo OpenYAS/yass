@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func newGainAudio(mixerErr error) (*Audio, *[]string) {

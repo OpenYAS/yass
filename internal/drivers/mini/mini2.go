@@ -6,11 +6,11 @@ import (
 	"path/filepath"
 	"strings"
 
-	"yass/internal/drivers/internal/alsa"
-	"yass/internal/drivers/internal/evdev"
-	"yass/pkg/audio"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/alsa"
+	"github.com/OpenYAS/yass/internal/drivers/internal/evdev"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const (

@@ -8,11 +8,11 @@ import (
 	"runtime"
 	"testing"
 
-	"yass/internal/drivers/internal/evdev"
-	"yass/internal/drivers/internal/fbscreen"
-	"yass/internal/platform"
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/evdev"
+	"github.com/OpenYAS/yass/internal/drivers/internal/fbscreen"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func TestStation_ProfileAndWiring(t *testing.T) {

@@ -19,9 +19,9 @@ import (
 	"os"
 	"time"
 
-	"yass"
-	"yass/pkg/hal"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 func main() {

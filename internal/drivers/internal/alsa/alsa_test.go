@@ -18,9 +18,9 @@ import (
 	"testing/iotest"
 	"time"
 
-	"yass/internal/process"
-	"yass/pkg/audio"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/process"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 type playbackRecorder struct {

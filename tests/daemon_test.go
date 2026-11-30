@@ -11,11 +11,11 @@ import (
 	"testing"
 	"time"
 
-	"yass/internal/runtime"
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/hal"
-	"yass/pkg/ipc"
+	"github.com/OpenYAS/yass/internal/runtime"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/ipc"
 )
 
 var socketSeq int

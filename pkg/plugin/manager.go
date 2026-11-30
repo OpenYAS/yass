@@ -7,9 +7,9 @@ import (
 	"log"
 	"sync"
 
-	"yass/pkg/capability"
-	"yass/pkg/events"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/events"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 // Manager runs trusted Go plugins deterministically and rolls back failed

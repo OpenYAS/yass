@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"sync"
 
-	"yass/pkg/capability"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 func validateOptions(opts Options) error {

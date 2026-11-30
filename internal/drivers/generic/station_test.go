@@ -6,9 +6,9 @@ import (
 	"log"
 	"testing"
 
-	"yass/internal/platform"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 func TestSoftwareMixer(t *testing.T) {

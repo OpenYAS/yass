@@ -12,14 +12,14 @@ import (
 	"context"
 	"log"
 
-	"yass/internal/drivers/internal/alsa"
-	"yass/internal/drivers/internal/common"
-	"yass/internal/drivers/internal/evdev"
-	"yass/internal/platform"
-	"yass/pkg/audio"
-	"yass/pkg/capability"
-	"yass/pkg/device"
-	"yass/pkg/hal"
+	"github.com/OpenYAS/yass/internal/drivers/internal/alsa"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/internal/drivers/internal/evdev"
+	"github.com/OpenYAS/yass/internal/platform"
+	"github.com/OpenYAS/yass/pkg/audio"
+	"github.com/OpenYAS/yass/pkg/capability"
+	"github.com/OpenYAS/yass/pkg/device"
+	"github.com/OpenYAS/yass/pkg/hal"
 )
 
 const touchDev = "/dev/input/event1" // aw933xx: swipe zones emit EV_KEY 114/115/582

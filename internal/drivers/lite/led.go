@@ -10,9 +10,9 @@ import (
 	"strconv"
 	"sync"
 
-	"yass/internal/drivers/internal/common"
-	"yass/pkg/hal"
-	"yass/pkg/led"
+	"github.com/OpenYAS/yass/internal/drivers/internal/common"
+	"github.com/OpenYAS/yass/pkg/hal"
+	"github.com/OpenYAS/yass/pkg/led"
 )
 
 // ledRing drives the 3-ring RGB LED over sysfs
