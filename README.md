@@ -199,6 +199,8 @@ Russian translation: [README.ru.md](README.ru.md) и [docs/ru/](docs/ru).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Original OpenQuasar attribution is retained
-for code carried into YASS. YASS is self-contained: the original source
-repository is not needed to build or run it.
+YASS is licensed under the [Apache License 2.0](LICENSE) (SPDX: Apache-2.0).
+[NOTICE](NOTICE) and the [third-party notices](THIRD_PARTY_NOTICES.md) preserve
+the original attribution. See the
+[contribution guidelines](CONTRIBUTING.md). YASS is self-contained and
+independent of Yandex.
